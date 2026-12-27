@@ -17,3 +17,9 @@ yarn
 ```sh
 yarn start:dev
 ```
+
+- run tests
+
+```sh
+yarn test
+```

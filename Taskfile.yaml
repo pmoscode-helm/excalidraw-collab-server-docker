@@ -1,6 +1,10 @@
 version: 3
 
 tasks:
+  test:
+    desc: Runs the tests
+    cmd: yarn test
+
   check:
     desc: Checks for NodeJS package upgrades
     cmd: ncu
