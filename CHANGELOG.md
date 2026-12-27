@@ -1,3 +1,9 @@
+# [1.3.0](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/compare/v1.2.1...v1.3.0) (2026-12-27)
+
+### Features
+
+* add testing capabilities and update build process ([c3de1e1](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/commit/c3de1e1ff260d6362a61ad0aebf3a008b5cf30e5))
+
 ## [1.2.1](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/compare/v1.2.0...v1.2.1) (2026-11-26)
 
 ### Bug Fixes
