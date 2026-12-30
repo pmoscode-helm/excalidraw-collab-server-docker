@@ -1,3 +1,9 @@
+## [1.3.1](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/compare/v1.3.0...v1.3.1) (2026-12-30)
+
+### Bug Fixes
+
+* update tsx to version 4.23.18 ([96cc5af](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/commit/96cc5afdca5c88c1b4a9a828e1c99a53c951846f))
+
 # [1.3.0](https://github.com/pmoscode-helm/excalidraw-collab-server-docker/compare/v1.2.1...v1.3.0) (2026-12-27)
 
 ### Features
